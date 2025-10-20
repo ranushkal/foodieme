@@ -1,0 +1,9 @@
+{
+  "short_name": "FoodieMe",
+  "name": "FoodieMe Menu Scanner",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#FF6B6B",
+  "background_color": "#ffffff"
+}
